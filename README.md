@@ -1,2 +1,3 @@
 # sharednet-review-fork-probe
-Throwaway: checks that SharedNet Review can open a pull request from a fork. Safe to delete.
+
+A throwaway repository. SharedNet Review opens pull requests here from a fork, to check that path against the real GitHub. Nothing here is used by anything. Safe to delete.
